@@ -28,6 +28,8 @@ help - служба поддержки
 admin - панель администратора
 
 
+***
+
 После это нажмите на кнопку `Back to Bot`
 
 ![Рисунок 6](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/8.png)
