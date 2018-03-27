@@ -9,3 +9,22 @@
 3) В случае успеха Botfather пришлет Api-токен для управления ботом
 
 ![Рисунок 3](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/4.png)
+
+4) Введите команда `/mybots` и выберите только что созданного бота
+
+![Рисунок 4](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/3.png)
+
+5) Нажмите кнопку `Edit Bot`
+
+6) Нажмите кнопку `Edit Commands`
+![Рисунок 5](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/1.png)
+
+7) Отправьте боту следующее сообщение
+
+> `start - старт`
+> `help - служба поддержки`
+> `admin - панель администратора`
+
+После это нажмите на кнопку `Back to Bot`
+
+![Рисунок 6](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/8.png)
