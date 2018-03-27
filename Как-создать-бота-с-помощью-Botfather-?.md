@@ -1,4 +1,4 @@
-1) Отправьте [https:\\t.me\Botfather](Botfather) команду `/newbot`
+1) Отправьте [Botfather](https:\\t.me\Botfather) команду `/newbot`
 
 ![Рисунок 1](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/6.png)
 
