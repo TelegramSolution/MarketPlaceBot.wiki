@@ -33,3 +33,11 @@ admin - панель администратора
 После это нажмите на кнопку `Back to Bot`
 
 ![Рисунок 6](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/8.png)
+
+8) Нажмите на кнопку `Bot Settings`
+
+9) Нажмите на кнопку `Inline Mode`
+
+10) Нажмите на кнопку `Turn On`
+
+![Рисунок 7](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/2.png)
