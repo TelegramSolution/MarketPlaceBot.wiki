@@ -41,3 +41,5 @@ admin - панель администратора
 10) Нажмите на кнопку `Turn On`
 
 ![Рисунок 7](https://raw.githubusercontent.com/TelegramSolution/MarketPlaceBot/master/WikiImg/CreateBot/2.png)
+
+11) Готово. Теперь можете начать установку
