@@ -21,3 +21,23 @@
 6) Нажмите кнопку "Изменить токен" и пришлите токен который вы получили в пункте 2
 
 ![Рисунок 6](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/Qiwi/4.png)
+
+![Рисунок 7](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/Qiwi/5.png)
+
+7) Нажмите кнопку "назад"
+
+![Рисунок 8](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/Qiwi/6.png)
+
+8) Нажмите кнопку "вкл/выкл плат. систем"
+
+![Рисунок 9](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/Qiwi/8.png)
+
+9) Нажмите на кнопку "Qiwi"
+
+![Рисунок 10](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/Qiwi/9.png)
+
+10) Готово. Теперь пользователи могу оплачивать заказы с помощью этой платежной системы  
+
+Можно добавить неограниченное количество номеров. При выставлении счета на оплату, будет выбираться случайный номер телефона.
+
+_Данное действие может совершить только владелец бота_
