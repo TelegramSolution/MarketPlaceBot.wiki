@@ -1,0 +1,1 @@
+1) [Скачайте](https://litecoin.org/ru/#download) и установите кошелек Litecoin
