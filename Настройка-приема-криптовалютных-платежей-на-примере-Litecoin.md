@@ -6,7 +6,7 @@
 
 ![Рисунок 1](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/ltc/1.png)
 
-3) Запустите это bat файл и дождитесь полной синхронизации базы данных
+3) Запустите этот bat файл и дождитесь полной синхронизации базы данных
 
 ![Рисунок 2](https://github.com/TelegramSolution/MarketPlaceBot/blob/master/WikiImg/ltc/2.png)
 
